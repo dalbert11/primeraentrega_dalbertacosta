@@ -1,0 +1,260 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    color: #1a1a1a;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.main-header {
+    background-color: #0d4aa1;
+    color: #fff;
+    padding: 0.5rem 0;
+    border-bottom: 3px solid #000;
+}
+
+.main-header .container h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.main-nav {
+    background-color: #000;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-nav ul li a {
+    color: #fff;
+    padding: 1rem 1.5rem;
+    display: block;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+    background-color: #444;
+}
+
+main {
+    padding: 2rem 0;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.featured-article {
+    background-color: #fff;
+}
+
+    .featured-article img {
+    width: 100%;
+    height: auto;
+}
+
+.featured-article-content {
+    padding: 1.5rem;
+}
+
+.featured-article h2 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.featured-article p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.sidebar .article-small {
+    background: #fff;
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.sidebar .article-small img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.sidebar .article-small h3 {
+    font-size: 1.1rem;
+    line-height: 1.3;
+}
+
+.secondary-news {
+    margin-top: 2rem;
+    border-top: 5px solid #ccc;
+    padding-top: 2rem;
+}
+
+.secondary-news h2 {
+    margin-bottom: 1.5rem;
+}
+
+    .articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+    .article-card {
+    background-color: #fff;
+    border-top: 4px solid #B80000;
+}
+
+.article-card-content {
+    padding: 1rem;
+}
+
+.article-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.main-footer {
+    background-color: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .featured-article h2 {
+    font-size: 1.8rem;
+    }
+}
+.main-nav ul li a.active-nav {
+    background-color: #B80000;
+    font-weight: 700;
+}
+.article-container {
+    max-width: 740px;
+}
+
+.full-article {
+    background-color: #fff;
+    padding: 2rem;
+}
+
+@media (min-width: 768px) {
+    .full-article {
+        padding: 3rem;
+    }
+}
+
+.article-header .article-category {
+    color: #B80000;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.article-header h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin: 0.5rem 0 1rem 0;
+}
+
+@media (min-width: 768px) {
+    .article-header h1 {
+    font-size: 2.8rem;
+    }
+}
+
+.article-meta {
+    color: #555;
+    font-size: 0.9rem;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    padding: 0.5rem 0;
+    margin-bottom: 2rem;
+}
+
+.main-article-image {
+    margin: 0 0 2rem 0;
+}
+
+.main-article-image figcaption {
+    font-size: 0.8rem;
+    color: #555;
+    padding-top: 0.5rem;
+}
+
+.article-body p {
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.article-body .article-lead {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.article-body h2 {
+    font-size: 1.8rem;
+    margin: 2rem 0 1rem 0;
+}
+
+.article-body blockquote {
+    border-left: 4px solid #B80000;
+    margin: 2rem 0;
+    padding: 0.5rem 1.5rem;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.article-body blockquote footer {
+    font-style: normal;
+    font-size: 1rem;
+    color: #555;
+    margin-top: 0.5rem;
+}
